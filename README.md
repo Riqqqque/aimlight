@@ -22,3 +22,7 @@ Aimlight checks this page for a new version when it starts and asks before insta
 - Your own hit sounds (.wav) and enemy models (.obj from Blender)
 
 This repository only hosts the downloads.
+
+## Licence
+
+Copyright (c) 2026 Rique. All rights reserved. Free to download and play for personal use; see [LICENSE](LICENSE). Don't redistribute, re-upload, sell, modify or reverse engineer it.
